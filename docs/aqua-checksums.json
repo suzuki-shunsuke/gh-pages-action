@@ -1,33 +1,33 @@
 {
   "checksums": [
     {
-      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.0/ghcp_darwin_amd64.tar.gz",
-      "checksum": "CA5EB65ED4469148B539AA4B83E1FB77887FAC3C36896DF8E5CC8702E7488B1A",
+      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.1/ghcp_darwin_amd64.tar.gz",
+      "checksum": "A86F1727002FEA3125D7BFE1B780AD5B2E0F51B70A4B9B5B4A98AA74A47BF0DA",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.0/ghcp_darwin_arm64.tar.gz",
-      "checksum": "56B0ED7135FEB44A2A7EC6A8960CA1E4C15D64B45A4ECDB307FC91A4EBBF33AC",
+      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.1/ghcp_darwin_arm64.tar.gz",
+      "checksum": "040133B3A55BC5BB4564659C7D08F9A673E37986D2B894F501041A633A891D28",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.0/ghcp_linux_amd64.tar.gz",
-      "checksum": "89D99FA73477C11A60B274E385B9E990125D411C73F971D4CF21069BF7DB92C6",
+      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.1/ghcp_linux_amd64.tar.gz",
+      "checksum": "3367E03A16B5EEDC77BEB442ED900F97A11B7673B76A6F9A6722B4DD58DA8F0A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.0/ghcp_linux_arm64.tar.gz",
-      "checksum": "7DE544BF3CD3FA2830671F078484F0AA2C9C8BEC8D7E887835250E77A62CC775",
+      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.1/ghcp_linux_arm64.tar.gz",
+      "checksum": "6F0BFD73873919B6781F37FA403ACDD299B3413C15DAAB949B1949D4A506BB98",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.0/ghcp_windows_amd64.zip",
-      "checksum": "96A93551D3FA3760A85B0128EE0BC48B8913041022A2F59DA1FD8FE3D9DFA1C5",
+      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.1/ghcp_windows_amd64.zip",
+      "checksum": "50BD887CF41B74E93501F06376229E919D8391603ADCBCF4D1CD81C8A394613F",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.0/ghcp_windows_arm64.zip",
-      "checksum": "07BA508B368F50266E06CED36135F2A68D4816CDC38D739AA7E7D50E0CBFC265",
+      "id": "github_release/github.com/suzuki-shunsuke/ghcp/v1.16.1/ghcp_windows_arm64.zip",
+      "checksum": "F3E86068A0FAC66F9026C43D2FF6F23F7E25652A5CF3A86F39F271242D435762",
       "algorithm": "sha256"
     },
     {
